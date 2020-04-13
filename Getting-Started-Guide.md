@@ -121,17 +121,18 @@ To setup iReport for database connectivity:
    2. In the menubar, select Tools –Options
    3. In the window, make sure iReport is selected, then select the Classpath tab.
    4. Click the Add JAR button.
-   5. Select the path to the driver.  In most cases, you are using the driver in Servoy as well, so it is good practice to just select the same driver you are using in Servoy.  You will find your Servoy drivers in the application_server/drivers folder. !SelectDriver.jpg!
+   5. Select the path to the driver.  In most cases, you are using the driver in Servoy as well, so it is good practice to just select the same driver you are using in Servoy.  You will find your Servoy drivers in the application_server/drivers folder. ![SelectDriver](https://user-images.githubusercontent.com/767773/79121372-d54aad80-7d9d-11ea-8edf-040dd204b793.jpg)
    6. After selecting the jar file, select the Open button.
    7. Your driver should appear in the list. Select OK to close the options window.
 
 2. Set up the database connection (datasource).
    1. Open iReport.
-   2. On the Designer toolbar, select the Report Datasources button !ReportDSButton.jpg!  
+   2. On the Designer toolbar, select the Report Datasources button ![ReportDSButton](https://user-images.githubusercontent.com/767773/79121700-910bdd00-7d9e-11ea-92aa-f3179ba63148.jpg)  
    3. In the Connections/Datasources window, select New.
    4. In the Datasource wizard, select Database JDBC connection and select the Next button
    5. Enter the connection information for your database connection.  A good place to find this information is in your Servoy Developer’s Database Server node; open the connection information for the database you want to use, and then copy the driver and url from Developer to this screen.  It is also a good idea to check the save password box or iReport will prompt you every time it wants to make a connection for a password.  Be sure to give the connection a name.
-   6. Click the test button.  You should see a success message. !DBConnection.jpg! 
+   6. Click the test button.  You should see a success message. ![DBConnection](https://user-images.githubusercontent.com/767773/79121658-75a0d200-7d9e-11ea-96fe-487eaee8af79.jpg)
+ 
    7. If the test was successful, click Save, then Close.
 
 ### Creating a New Report
@@ -179,8 +180,8 @@ The source of the fields for a direct database connection report come from the S
 
 To open the query window:
 1. Open the report in iReport
-2. In the report editor window, on the report toolbar, select Report Query button !ReportQueryButton.jpg! 
-3. The Report Query window appears, giving many different options to build the query and fields. !RptQueryWindow.jpg!
+2. In the report editor window, on the report toolbar, select Report Query button ![ReportQueryButton](https://user-images.githubusercontent.com/767773/79121787-d03a2e00-7d9e-11ea-81d7-24e64eb3de3d.jpg)
+3. The Report Query window appears, giving many different options to build the query and fields. ![RptQueryWindow](https://user-images.githubusercontent.com/767773/79121762-bbf63100-7d9e-11ea-8a7e-4826feb74f57.jpg)
 
 Some of the features of the Report Query window:
 - An editor window to type SELECT statements into and options to load or save these queries
@@ -269,14 +270,14 @@ Ideally, we want to run these reports in Servoy.  This will require writing some
 1. Start Servoy
 2. Open a browser and navigate the Servoy Application Server Administration Page: http://<your_server_or_localhost>:8080/servoy- admin.  _NOTE: For Developer, go to localhost._
 3. On the admin page, select Server Plugins from left side menu.
-4. Under the jasperPluginRMI, enter the path to the folder that contains your reports !ServoyAdminJR.jpg!
+4. Under the jasperPluginRMI, enter the path to the folder that contains your reports ![ServoyAdminJR](https://user-images.githubusercontent.com/767773/79121847-f6f86480-7d9e-11ea-882b-2899162c3b62.jpg)
 5. Select Save Settings.
 6. Restart Application Server (or Developer)
 
 ### Using the JasperReports Plug-In
 
 The JasperReports Plug-in appears in the Solution Explorer in the plugins node just like any other plugin.  There are a handful of functions available, but the function we want to use to run reports is the runReport function
-!SolExpJRPlugin.jpg! !RunReport.jpg!
+![SolExpJRPlugin](https://user-images.githubusercontent.com/767773/79121902-142d3300-7d9f-11ea-88f7-6e82aae0e2e3.jpg) ![RunReport](https://user-images.githubusercontent.com/767773/79121923-1f805e80-7d9f-11ea-85ac-8a45eea7dbe1.jpg)
   
 The runReport function has 6 parameters:
 - First Parameter
