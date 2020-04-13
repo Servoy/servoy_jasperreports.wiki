@@ -8,7 +8,7 @@ Written documentation for the plugin.
 
 - [Getting Started Guide](https://github.com/Servoy/servoy_jasperreports/wiki/Getting-Started-Guide)
 - [Foundset Based Reports Guidelines](https://github.com/Servoy/servoy_jasperreports/wiki/Foundset-Based-Reports-Guidelines)
-- [Font_Extension_Reports_Guidelines](https://github.com/Servoy/servoy_jasperreports/wiki/font_extension_reports_guidelines)
+- [Font Extension Reports Guidelines](https://github.com/Servoy/servoy_jasperreports/wiki/Font-Extension-Reports-Guidelines)
 
 # Other resources
 Notes on using other related resources, such as iReports:
