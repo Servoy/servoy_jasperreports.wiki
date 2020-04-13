@@ -1,5 +1,3 @@
-# Foundset Based Reports Guidelines
-
 The usage of a foundset as a datasource for a report is one of the core features of the plugin. 
 In the case of a foundset based report, when exporting the report (i.e. using the @runReport@ function of the plugin), the report filling step of the export process is executed on the client. This situation requires special handling of resources (subreports/images/style templates). The current wiki page describes how resource loading works in this context, with an emphasis on the server-client scenario.
 *IMPORTANT NOTE*: In what follows, we are using Java based expressions inside reports. Although "Groovy is reported to be fully Java compatible":http://community.jaspersoft.com/wiki/creating-expressions-using-groovy, several problems have been reported over time, regarding the usage of Groovy as reporting language and Java expressions inside a report. Therefore, we recommend that you set the report scripting language to Java when using Java based expressions inside the report.
