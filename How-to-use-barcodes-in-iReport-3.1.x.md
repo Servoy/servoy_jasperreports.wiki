@@ -1,7 +1,3 @@
-# How to use barcodes in iReport 3.1.x
-
-## How to use barcodes in iReport 3.1.x
-
 If we want to show barcodes in iReport we first need to create a jarfile that contains the class that renders images from barcodes:
 - First download jasperReports on http://www.jasperforge.org and install this.
 - Download Apache Ant from http://ant.apache.org and install this. Make sure to add the ant\lib folder to your PATH environment variable.
