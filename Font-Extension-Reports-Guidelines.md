@@ -1,5 +1,3 @@
-# Font Extension Reports Guidelines
-
 Although using different fonts in your report seems simple, but there are a lot of problems!! The main problem is that the available fonts are provided by the operating system and for this reason you can have:
 A font that it is available in one operating system isn't available in another. 
 A font can be available in different operating systems but it could be slightly different from one to another.
