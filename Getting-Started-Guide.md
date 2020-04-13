@@ -1,5 +1,4 @@
 ## Table of contents
-* [Getting Started Guide](#getting-started-guide)
   * [Get the Plug-in](#get-the-plug-in)
     * [Choosing the Correct Version](#choosing-the-correct-version)
   * [Installing the Plug-in](#installing-the-plug-in)
@@ -18,7 +17,6 @@
     * [Configuring the Plug-in](#configuring-the-plug-in)
     * [Using the JasperReports Plug-In](#using-the-jasperreports-plug-in)
 
-# Getting Started Guide
 Getting started with JasperReports in Servoy can be obtained in 5 easy steps.
 
 1. Get the plug-in
