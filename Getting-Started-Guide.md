@@ -26,7 +26,7 @@ Getting started with JasperReports in Servoy can be obtained in 5 easy steps.
 5. Run the Report
 
 ## Get the Plug-in
-The first step in using JasperReports with Servoy is to get the plug-in.  The plug-in is available at https://github.com/Servoy/servoy_jasperreports as an open source project.  There are three different options for the plug-in
+The first step in using JasperReports with Servoy is to get the plug-in. The plug-in is available at https://github.com/Servoy/servoy_jasperreports as an open source project.  There are three different options for the plug-in
 
 * Basic
 * ChartNScript
@@ -49,7 +49,7 @@ _NOTE:  The advanced version also allows you to choose the version of JasperRepo
 ## Installing the Plug-in
 
 To install the Basic or ChartNScript versions:
-1. Download the desired plug-in (should be a compressed file).
+1. Download the desired plug-in (should be a compressed file) from https://github.com/Servoy/servoy_jasperreports/releases
 2. Uncompress the file.
 3. If Servoy Developer is running, shut down Developer.
 4. Move the three items from the folder (servoy_jasperreports.jar, servoy_jasperreports.jar.jnlp, and the servoy_jasperreports folder) into the application_server/plugins folder.
