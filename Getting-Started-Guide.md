@@ -12,7 +12,7 @@
     * [Field Selection in a Direct Database Connection Report.](#field-selection-in-a-direct-database-connection-report)
     * [Using Parameters for SQL Query Based Reports](#using-parameters-for-sql-query-based-reports)
     * [Build the Report – Designing the Layout](#build-the-report--designing-the-layout)
-  * [Run the Report](#run-the-report)(#run-the-report)
+  * [Run the Report](#run-the-report)
     * [Previewing with iReport](#previewing-with-ireport)
     * [Configuring the Plug-in](#configuring-the-plug-in)
     * [Using the JasperReports Plug-In](#using-the-jasperreports-plug-in)
