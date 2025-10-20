@@ -80,7 +80,7 @@ Once you have downloaded the installer/dmg/zip folders, follow the instructions 
 
 Using Jaspersoft Studio, we can start building a report to run from Servoy. Here are some things to consider before we start building our report:
 - What data are we going to use to build a report? Which tables are involved?
-- Will there be any “disconnected” data?  Will there be pieces of the report that are not relationally joined? (In other words, will there be a need for a sub-report?)
+- Will there be any "disconnected" data? Will there be pieces of the report that are not relationally joined? (In other words, will there be a need for a sub-report?)
 - What is our delivery method?  Will this be delivered through smart client, web client (deprecated) or NG/Titanium clients? Are we just launching these reports from Servoy, or will they also be used with Jasper Server?
 - Data filling options: do we want to use a direct database connect or do we want to use a FoundSet or DataSet passed to the report from Servoy? Note that this answer may be determined by the answers to the questions above.
 
@@ -236,7 +236,7 @@ Adding a group to a report:
 
 In certain cases, you may want to display a value based on the group. Example: if you are grouping by customers, the companyname field would be handy to display. To add a field to a group band:
 1. Select the field from the Outline View and drag/drop it on the desired group band.
-2. A window appears asking for a choice between two options. Select “No calculation function”.
+2. A window appears asking for a choice between two options. Select "No calculation function".
 3. A text field based on the field is added to the group band.
 
 In other cases, you may want to display an aggregate value for the entire group. Example: If you were grouping the report by orders, you may want to show the total number of items for the entire order. You can place the quantity field from the order_details table in the group band to aggregate and show the total items for the entire order. To add an aggregate value to the group band:
@@ -275,10 +275,10 @@ The JasperReports Plug-in appears in the Solution Explorer in the plugins node j
   
 The runReport function has 6 parameters:
 - First Parameter
-  - Can be either: a server name (like “example_data”) or a Foundset (foundset or customers_to_orders) or a DataSet (result from databasemanager.getDataSetByQuery())
+  - Can be either: a server name (like "example_data") or a Foundset (foundset or customers_to_orders) or a DataSet (result from databasemanager.getDataSetByQuery())
   - When using a server name, the report must have a SQL query to run in order to get the data.
 - Second Parameter
-  - Name of report (“rptName.jrxml” OR “rptName.jasper”)
+  - Name of report ("rptName.jrxml" OR "rptName.jasper")
   - If a jrxml file is supplied, it will run the .jasper file first; if the .jasper file does not exist, it will try to compile the report into memory.
 - Third Parameter
   - Can be one of four things
@@ -286,7 +286,7 @@ The runReport function has 6 parameters:
     - Boolean value for print dialog to appear
     - Printer name to print the file
     - Map like {FILENAME : "myfilename", DOWNLOAD : true} to trigger download of the report with the specified filename from the web client
-  - If null and output option is set to “print”, the report will print to the default printer without dialog.
+  - If null and output option is set to "print", the report will print to the default printer without dialog.
   - If it is a file name and path, and the method is called from a Web/NG/Titanium client, the file is saved server side and the path should be valid on the server.
 - Fourth Parameter
   - Output options
@@ -304,13 +304,13 @@ The runReport function has 6 parameters:
   - Report Parameters
     - Parameters must be passed as an object.
       - var params = new Object();
-      - params.parameter1 = “First Parameter”;
+      - params.parameter1 = "First Parameter";
       - params.parameter2 = 2;
     - OR
-      - var params = {parameter1:”First Parameter”, parameter2:2};
+      - var params = {parameter1:"First Parameter", parameter2:2};
 - Sixth Parameter
   - Locale String
-    - This is an i18n string, example “en” for English.
+    - This is an i18n string, example "en" for English.
     - If non is specified, it will use the current client’s language
 - Statement Return
   - runReport returns a value of type byte array
