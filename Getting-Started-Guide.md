@@ -69,7 +69,7 @@ Report templates are basically xml files.  The report template provides a specif
 
 Jaspersoft Studio is available from JasperSoft, and similar to JasperReports, there are community editions available. To download Jaspersoft Studio, you can go to https://community.jaspersoft.com/download-jaspersoft/
 
-_NOTE: It is relatively important to use the same versions of JasperReports and Jaspersoft Studio. Sometimes there are subtle differences between versions that can cause things to break when running reports. If you are using the Basic or ChartNScript versions of the plug-in, they are already built on a specific version of JasperReports. Be sure to read the release notes for the plug-in to ensure you download the correct version of Jaspersoft Studio.
+_NOTE: It is relatively important to use the same versions of JasperReports and Jaspersoft Studio. Sometimes there are subtle differences between versions that can cause things to break when running reports. If you are using the Basic or ChartNScript versions of the plug-in, they are already built on a specific version of JasperReports. Be sure to read the release notes for the plug-in to ensure you download the correct version of Jaspersoft Studio._
 
 Once you have downloaded the installer/dmg/zip folders, follow the instructions provided by JasperSoft to install Jaspersoft Studio. Some key features/information about Jaspersoft Studioand JasperReports:
 - Reports built in JasperReports/Jaspersoft Studio are banded reports, meaning that the layout of the report’s sections is in horizontal bands.  Examples of bands include title, page header, page footer, detail, summary, etc.  Each band prints on the report depending on its role, i.e. a page header prints at the top of each page.
@@ -264,7 +264,7 @@ Before using the plug-in, we must configure it for use. To properly configure th
 1. Start Servoy
 2. Open a browser and navigate the Servoy Application Server Administration Page: http://<your_server_or_localhost>:8080/servoy- admin.  _NOTE: For Developer, go to localhost._
 3. On the admin page, select Server Plugins from left side menu.
-4. Under jasperReports, enter the path to the folder that contains your reports. _NOTE: you can see that path if you want to point directly to the Jaspersoft Studio workspace by right clicking inside the Project Explorer view and choosing Properties ![ServoyAdminJR](https://user-images.githubusercontent.com/767773/79121847-f6f86480-7d9e-11ea-882b-2899162c3b62.jpg)
+4. Under jasperReports, enter the path to the folder that contains your reports. _NOTE: you can see that path, if you want to point directly to the Jaspersoft Studio workspace by right clicking inside the Project Explorer view and choosing Properties_ ![ServoyAdminJR](https://user-images.githubusercontent.com/767773/79121847-f6f86480-7d9e-11ea-882b-2899162c3b62.jpg)
 5. Select Save Settings.
 6. Restart Application Server (or Developer)
 
