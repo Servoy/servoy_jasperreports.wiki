@@ -42,7 +42,7 @@ _IMPORTANT:  If you are using Groovy as your expression language in the report, 
 
 ChartNScript – This version includes libraries for Groovy support as well as the libraries needed for building charts in JasperReports.  It is the version used by most people.
 
-Advanced – This version allows for the most flexibility of the plug-in as you must specify and build it yourself.  This requires installing JasperReports (not iReport) and ANT.  Using ANT, you will build your own version, pulling the libraries needed from your JasperReports installation.  This version is required if you want to use some of the more specialized features of JasperReports, such as barcodes and vector graphics.
+Advanced – This version allows for the most flexibility of the plug-in as you must specify and build it yourself.  This requires installing JasperReports (not Jaspersoft Studio) and ANT.  Using ANT, you will build your own version, pulling the libraries needed from your JasperReports installation.  This version is required if you want to use some of the more specialized features of JasperReports, such as barcodes and vector graphics.
 
 _NOTE:  The advanced version also allows you to choose the version of JasperReports you want to use and also adjust any supporting libraries as necessary._ 
 
@@ -78,7 +78,7 @@ Once you have downloaded the installer/dmg/zip folders, follow the instructions 
 
 ## Build the Report
 
-Using iReport, we can start building a report to run from Servoy.  Some considerations to consider before we start building our report:
+Using Jaspersoft Studio, we can start building a report to run from Servoy. Here are some things to consider before we start building our report:
 - What data are we going to use to build a report? Which tables are involved?
 - Will there be any “disconnected” data?  Will there be pieces of the report that are not relationally joined? (In other words, will there be a need for a sub-report?)
 - What is our delivery method?  Will this be delivered through smart client, web client (deprecated) or NG/Titanium clients? Are we just launching these reports from Servoy, or will they also be used with Jasper Server?
@@ -250,7 +250,7 @@ Other elements can be added from the Palette window. Note that some elements may
 
 ### Previewing with Jaspersoft Studio.
 
-If you have built a SQL query report, you can run this report directly in iReport. To preview the report in Jaspersoft Studio:
+If you have built a SQL query report, you can run this report directly in Jaspersoft Studio. To preview the report in Jaspersoft Studio:
 1. Save the report.
 2. Click on the Preview tab below the design area of the report's editor.
 3. The report will compile. Check for any errors in the console, if the report compiled without errors, it will start fill data.
