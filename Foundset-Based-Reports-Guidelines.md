@@ -34,7 +34,7 @@ If you want to use the Servoy Foundset datasource of the main report as the data
 
 ## Images
 
-When using images in the report, the image files must reside in a location relative to the extra directories admin page server plugin setting ( Servoy Admin page - Server Plugins - jasperReports - directories.jasper.extra); they must follow the same relative location rule as sub-reports, but corresponding to the extra directories that is set.
+When using images in the report, the image files must reside in a location relative to the extra directories admin page server plugin setting (Servoy Admin page - Server Plugins - jasperReports - directories.jasper.extra); they must follow the same relative location rule as sub-reports, but corresponding to the extra directories that is set.
 
 When exporting to all formats, except 'view'/'print', mark the image as _isLazy_ in the Properties View. The image expression value should designate a file that resides at a location as explained above.
 
@@ -53,8 +53,8 @@ For showing media columns from the foundset:
 
 ## Styles
 
-Loading of style templates in a foundset based report is similar to that of images. The corresponding plugin function to load style resources is _JasperReportsResourceLoader.loadStyle_. It should be used, inside the report, as template expression as follows: com.servoy.plugins.jasperreports.JasperReportsResourceLoader.loadStyle("style.jrtx")
+Loading of style templates in a foundset based report is similar to that of images. The corresponding plugin function to load style resources is __JasperReportsResourceLoader.loadStyle__. It should be used, inside the report, as a template expression: com.servoy.plugins.jasperreports.JasperReportsResourceLoader.loadStyle("style.jrtx")
 
-The style must reside in the extra resource directories or a dir relative to that.
+The style must reside in the extra resource directories. Or in a dir relative to that (include sub-dirs then in loadStyle).
 
 The loading of styles inside sub-reports of foundset based (main) reports should follow the same guidelines to that of image loading (i.e. the _loadStyle_ function should be used at all times, for all export formats).
