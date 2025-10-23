@@ -1,3 +1,5 @@
+(this page needs to be updated to the usage of latest Jaspersoft Studio & Servoy)
+
 If we want to show barcodes in iReport we first need to create a jarfile that contains the class that renders images from barcodes:
 - First download jasperReports on http://www.jasperforge.org and install this.
 - Download Apache Ant from http://ant.apache.org and install this. Make sure to add the ant\lib folder to your PATH environment variable.
