@@ -10,7 +10,7 @@ Written documentation for the plugin.
 - [Foundset Based Reports Guidelines](https://github.com/Servoy/servoy_jasperreports/wiki/Foundset-Based-Reports-Guidelines)
 - [Font Extension Reports Guidelines](https://github.com/Servoy/servoy_jasperreports/wiki/Font-Extension-Reports-Guidelines)
 
-# Upgarding to Servoy JasperReports Plugin xxxx.x.x_7.x.x - that uses JasperReports version 7.x.x
+# Upgrading to Servoy JasperReports Plugin xxxx.x.x_7.x.x - that uses JasperReports version 7.x.x
 Take into consideration  the following breaking changes:
 
 - breaking backward compatibility of serialized/compiled *.jasper report template files,
